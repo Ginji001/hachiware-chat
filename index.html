@@ -444,15 +444,13 @@ const LS_KEY = "hachiware-chat-state-v1";
 const CAT_ICON = "icon-512.png";
 
 /* チャットで使うのは上位モデルのみ（この順で表示）。既定は先頭のDeepSeek V3.2。末尾のglm-5.3は復帰監視用（一覧に戻れば自動で再表示される） */
-const TOP_CHAT_IDS = ["deepseek-v3.2", "deepseek-v4.1-flash", "glm-5.3-flash", "kimi-k3.1-pro", "minimax-m3.1-flash", "tencent/hy4-flash", "glm-5.3"];
+const TOP_CHAT_IDS = ["deepseek-v3.2", "deepseek-v4.1-flash", "minimax-m3.1-flash", "stealth/psychotic-killer", "glm-5.3"];
 const FALLBACK_MODELS = {
   chat: [
     { id: "deepseek-v3.2", label: "DeepSeek V3.2" },
     { id: "deepseek-v4.1-flash", label: "DeepSeek V4.1 Flash" },
-    { id: "glm-5.3-flash", label: "GLM 5.3 Flash" },
-    { id: "kimi-k3.1-pro", label: "Kimi K3.1 Pro" },
     { id: "minimax-m3.1-flash", label: "MiniMax M3.1 Flash" },
-    { id: "tencent/hy4-flash", label: "Hy4 Flash" },
+    { id: "stealth/psychotic-killer", label: "Psychotic Killer (Stealth)" },
   ],
   image: [
     { id: "flux-2-dev", label: "FLUX.2 Dev（高画質）" },
